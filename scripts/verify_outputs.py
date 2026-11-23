@@ -5,12 +5,20 @@ import re
 
 import numpy as np
 import pandas as pd
+import nbformat
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "sprints/s12/results"
 
 
 def main():
+    for name in ("optimizer_backtest.ipynb", "bias_test.ipynb", "leakage_demo.ipynb"):
+        notebook = nbformat.read(ROOT / "sprints/s12" / name, as_version=4)
+        nbformat.validate(notebook)
+        cells = [cell for cell in notebook.cells if cell.cell_type == "code"]
+        assert cells and all(cell.execution_count is not None for cell in cells)
+        assert all(o.output_type != "error" for cell in cells for o in cell.outputs)
+        assert any("image/png" in o.get("data", {}) for cell in cells for o in cell.outputs)
     returns = pd.read_csv(ROOT / "data/processed/returns.csv",index_col=0,parse_dates=True)
     summary = pd.read_csv(OUT / "portfolio_comparison.csv")
     results = []

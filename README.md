@@ -34,15 +34,21 @@ quant-research/
 │   └── test_backtest.py        # SciPy ranks + учёт NAV + причинность
 ├── scripts/
 │   ├── reproduce.sh
-│   └── run_s12.py
+│   ├── run_s12.py
+│   ├── execute_notebooks.py   # выполнение ноутбуков с сохранением выводов
+│   └── verify_outputs.py
 ├── data/                      # игнорируется Git, пересобирается скриптом
 ├── notes/
 │   ├── research-12.md
-│   └── errors.md
+│   ├── errors.md
+│   └── interview-log.md       # отложено, 0 из 6 задач
 └── sprints/
     ├── s07/README.md          # объём восстановленных зависимостей
     └── s12/
         ├── README.md
+        ├── optimizer_backtest.ipynb
+        ├── bias_test.ipynb
+        ├── leakage_demo.ipynb
         ├── figures/
         └── results/           # таблицы, веса, аудит и метаданные
 ```

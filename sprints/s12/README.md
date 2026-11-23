@@ -76,7 +76,7 @@ Bias каждого портфеля: `sqrt(mean_t(r_p²/v))`. Идеал 1; б�
 ## Бэктест: до и после
 
 OOS 2015–2023. На старте каждого месяца обучение на предыдущих 252 завершённых днях,
-последний таргет t−2. Десять признаков: ранги доходностей за 1,2,3,5,10,20,40,60,120,240 дней;
+последний таргет t−2. Десять признаков: ранги сумм дневных доходностей за 1,2,3,5,10,20,40,60,120,240 дней;
 короткие горизонты до 5 дней — reversal, остальные momentum. Признак для дня t использует данные до t−2.
 Ridge λ=0.1, прогноз — дневная доходность сверх среднего по инструментам.
 Равная и IC-схемы калибруются на прошлом году в единицы доходности.
@@ -191,6 +191,9 @@ Purged KFold допускает обучение на будущих относ�
 [López de Prado: обсуждение пересечений в PurgedKFold](https://github.com/hudson-and-thames/mlfinlab/issues/295).
 Среда запуска и параметры: [run_manifest.json](results/run_manifest.json).
 Лог тестов: [pytest.txt](results/pytest.txt). Машиночитаемые проверки: [checks.json](results/checks.json).
+Ноутбуки с выполненными ячейками, таблицами и графиками:
+[optimizer_backtest.ipynb](optimizer_backtest.ipynb), [bias_test.ipynb](bias_test.ipynb),
+[leakage_demo.ipynb](leakage_demo.ipynb). Их выполняет `scripts/execute_notebooks.py` в общей команде.
 Независимая симуляция денежных позиций и кэша из сохранённых весов:
 [independent_accounting_check.json](results/independent_accounting_check.json),
 пересчитывается скриптом `scripts/verify_outputs.py` в общей команде воспроизведения.

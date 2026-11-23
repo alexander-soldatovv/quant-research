@@ -11,4 +11,5 @@ mkdir -p sprints/s12/results
 .venv/bin/python -m pip check
 .venv/bin/python -m pytest -q | tee sprints/s12/results/pytest.txt
 .venv/bin/python scripts/run_s12.py
+.venv/bin/python scripts/execute_notebooks.py
 .venv/bin/python scripts/verify_outputs.py

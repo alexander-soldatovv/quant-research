@@ -11,6 +11,7 @@ dependencies = [
   "numpy==2.2.6", "pandas==2.2.3", "scipy==1.15.3",
   "scikit-learn==1.6.1", "cvxpy==1.6.5", "clarabel==0.11.1",
   "matplotlib==3.10.3", "pytest==8.3.5",
+  "nbformat==5.10.4", "nbclient==0.10.2", "ipykernel==6.29.5",
 ]
 
 [tool.setuptools.packages.find]
