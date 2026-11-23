@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-research-s12"
+version = "0.1.0"
+description = "Portfolio optimization, PCA risk and purged validation research"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "numpy==2.2.6", "pandas==2.2.3", "scipy==1.15.3",
+  "scikit-learn==1.6.1", "cvxpy==1.6.5", "clarabel==0.11.1",
+  "matplotlib==3.10.3", "pytest==8.3.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

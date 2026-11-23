@@ -1,0 +1,12 @@
+{
+  "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp_202412/100_Portfolios_10x10_Daily_CSV.zip",
+  "sha256": "2b0572e0773006acd1e24699f405b167e2519f82c6029f8c5a0e994f2f737421",
+  "rows": 3522,
+  "instruments": 100,
+  "start": "2010-01-04",
+  "end": "2023-12-29",
+  "table": "Average Value Weighted Returns -- Daily",
+  "units": "decimal daily total returns",
+  "dataset_vintage": "2024-12 FIZ",
+  "missing_values": 0
+}

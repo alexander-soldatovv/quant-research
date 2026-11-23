@@ -1,0 +1,9 @@
+{
+  "data_sha256_verified": true,
+  "bias_mean_in_reference_range": true,
+  "all_optimizer_calls_under_one_second": true,
+  "turnover_reduced": true,
+  "net_sharpe_not_worse_than_feasible_rank": true,
+  "purged_overlap_count_zero": true,
+  "interview_block_completed": false
+}

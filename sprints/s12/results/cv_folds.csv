@@ -1,0 +1,211 @@
+experiment,method,fold,r2,train_rows,test_rows,overlapping_train_rows,seed
+null_overlap_control,KFold shuffled,0,0.5959709594179685,2400,600,2193,0.0
+null_overlap_control,KFold shuffled,1,0.6019054585197352,2400,600,2178,0.0
+null_overlap_control,KFold shuffled,2,0.5587739828346305,2400,600,2104,0.0
+null_overlap_control,KFold shuffled,3,0.5887657260084678,2400,600,2141,0.0
+null_overlap_control,KFold shuffled,4,0.5806886126133527,2400,600,2111,0.0
+null_overlap_control,Same shuffled folds + purge,0,-0.3318608871209425,112,600,0,0.0
+null_overlap_control,Same shuffled folds + purge,1,-0.6860836361739546,129,600,0,0.0
+null_overlap_control,Same shuffled folds + purge,2,-0.6932660411530891,201,600,0,0.0
+null_overlap_control,Same shuffled folds + purge,3,-0.2705515062393802,168,600,0,0.0
+null_overlap_control,Same shuffled folds + purge,4,-0.557189868152536,180,600,0,0.0
+null_overlap_control,KFold chronological,0,-0.4338919785630737,2400,600,5,0.0
+null_overlap_control,KFold chronological,1,-0.9937139383948403,2400,600,10,0.0
+null_overlap_control,KFold chronological,2,-0.6524018333639316,2400,600,10,0.0
+null_overlap_control,KFold chronological,3,-0.05202104370503191,2400,600,10,0.0
+null_overlap_control,KFold chronological,4,-2.089717254818508,2400,600,5,0.0
+null_overlap_control,Purged chronological + embargo,0,-2.5172272234158273,2393,600,0,0.0
+null_overlap_control,Purged chronological + embargo,1,-2.2630303015751294,2388,600,0,0.0
+null_overlap_control,Purged chronological + embargo,2,-0.8000998447451437,2388,600,0,0.0
+null_overlap_control,Purged chronological + embargo,3,-0.4465887303432372,2388,600,0,0.0
+null_overlap_control,Purged chronological + embargo,4,-2.9093332247313106,2395,600,0,0.0
+null_overlap_control,KFold shuffled,0,0.63087244365521,2400,600,2106,1.0
+null_overlap_control,KFold shuffled,1,0.6138583091557498,2400,600,2147,1.0
+null_overlap_control,KFold shuffled,2,0.646438722360243,2400,600,2085,1.0
+null_overlap_control,KFold shuffled,3,0.6267776337601358,2400,600,2106,1.0
+null_overlap_control,KFold shuffled,4,0.564760998744922,2400,600,2112,1.0
+null_overlap_control,Same shuffled folds + purge,0,-0.4795218092719007,190,600,0,1.0
+null_overlap_control,Same shuffled folds + purge,1,-0.3977315098192158,157,600,0,1.0
+null_overlap_control,Same shuffled folds + purge,2,-0.5862532837917287,220,600,0,1.0
+null_overlap_control,Same shuffled folds + purge,3,-0.726662902232543,204,600,0,1.0
+null_overlap_control,Same shuffled folds + purge,4,-0.4789179988468548,190,600,0,1.0
+null_overlap_control,KFold chronological,0,-0.29454646310414034,2400,600,5,1.0
+null_overlap_control,KFold chronological,1,-0.0959798032811372,2400,600,10,1.0
+null_overlap_control,KFold chronological,2,-0.986350550996788,2400,600,10,1.0
+null_overlap_control,KFold chronological,3,-0.841272469553729,2400,600,10,1.0
+null_overlap_control,KFold chronological,4,-0.0035970268737945954,2400,600,5,1.0
+null_overlap_control,Purged chronological + embargo,0,-1.8915675689126243,2393,600,0,1.0
+null_overlap_control,Purged chronological + embargo,1,-0.8028384676065525,2388,600,0,1.0
+null_overlap_control,Purged chronological + embargo,2,-0.9903496274970931,2388,600,0,1.0
+null_overlap_control,Purged chronological + embargo,3,-0.04449233877819614,2388,600,0,1.0
+null_overlap_control,Purged chronological + embargo,4,-0.49945722266935144,2395,600,0,1.0
+null_overlap_control,KFold shuffled,0,0.6273440474419048,2400,600,2136,2.0
+null_overlap_control,KFold shuffled,1,0.6192466677250302,2400,600,2146,2.0
+null_overlap_control,KFold shuffled,2,0.6442174776171958,2400,600,2149,2.0
+null_overlap_control,KFold shuffled,3,0.6311972080865597,2400,600,2103,2.0
+null_overlap_control,KFold shuffled,4,0.6056889840774184,2400,600,2169,2.0
+null_overlap_control,Same shuffled folds + purge,0,-0.6091311757934885,159,600,0,2.0
+null_overlap_control,Same shuffled folds + purge,1,-0.38801062031191846,160,600,0,2.0
+null_overlap_control,Same shuffled folds + purge,2,-0.8381401964232882,147,600,0,2.0
+null_overlap_control,Same shuffled folds + purge,3,-0.23147811943748442,193,600,0,2.0
+null_overlap_control,Same shuffled folds + purge,4,-0.42910402993399654,137,600,0,2.0
+null_overlap_control,KFold chronological,0,-0.9305114031932404,2400,600,5,2.0
+null_overlap_control,KFold chronological,1,-0.28386361103437086,2400,600,10,2.0
+null_overlap_control,KFold chronological,2,-0.34572477891079045,2400,600,10,2.0
+null_overlap_control,KFold chronological,3,-0.05300641890738622,2400,600,10,2.0
+null_overlap_control,KFold chronological,4,-1.6200900120546375,2400,600,5,2.0
+null_overlap_control,Purged chronological + embargo,0,-2.0260892017609136,2393,600,0,2.0
+null_overlap_control,Purged chronological + embargo,1,-1.0024810645795719,2388,600,0,2.0
+null_overlap_control,Purged chronological + embargo,2,-2.0280764982228856,2388,600,0,2.0
+null_overlap_control,Purged chronological + embargo,3,-0.20010468847495422,2388,600,0,2.0
+null_overlap_control,Purged chronological + embargo,4,-0.2702494415906689,2395,600,0,2.0
+null_overlap_control,KFold shuffled,0,0.5364648712966327,2400,600,2151,3.0
+null_overlap_control,KFold shuffled,1,0.5483339548655038,2400,600,2106,3.0
+null_overlap_control,KFold shuffled,2,0.5974886298708534,2400,600,2124,3.0
+null_overlap_control,KFold shuffled,3,0.5692072050315167,2400,600,2072,3.0
+null_overlap_control,KFold shuffled,4,0.5848962085838592,2400,600,2130,3.0
+null_overlap_control,Same shuffled folds + purge,0,-0.3929513591817495,151,600,0,3.0
+null_overlap_control,Same shuffled folds + purge,1,-0.6202566492279837,184,600,0,3.0
+null_overlap_control,Same shuffled folds + purge,2,-0.34184730369730065,177,600,0,3.0
+null_overlap_control,Same shuffled folds + purge,3,-0.37368140145899287,217,600,0,3.0
+null_overlap_control,Same shuffled folds + purge,4,-0.394242983103116,162,600,0,3.0
+null_overlap_control,KFold chronological,0,-0.9354305010168877,2400,600,5,3.0
+null_overlap_control,KFold chronological,1,-0.03734366954396218,2400,600,10,3.0
+null_overlap_control,KFold chronological,2,-0.15244735118299912,2400,600,10,3.0
+null_overlap_control,KFold chronological,3,-0.8676715838714701,2400,600,10,3.0
+null_overlap_control,KFold chronological,4,-0.16636229258073088,2400,600,5,3.0
+null_overlap_control,Purged chronological + embargo,0,-1.915751347103189,2393,600,0,3.0
+null_overlap_control,Purged chronological + embargo,1,-0.17604849132319522,2388,600,0,3.0
+null_overlap_control,Purged chronological + embargo,2,-0.5774354318893908,2388,600,0,3.0
+null_overlap_control,Purged chronological + embargo,3,-0.7898225064672586,2388,600,0,3.0
+null_overlap_control,Purged chronological + embargo,4,-0.1593914486254311,2395,600,0,3.0
+null_overlap_control,KFold shuffled,0,0.6479968800643069,2400,600,2126,4.0
+null_overlap_control,KFold shuffled,1,0.5738128897306323,2400,600,2174,4.0
+null_overlap_control,KFold shuffled,2,0.5999517737479373,2400,600,2140,4.0
+null_overlap_control,KFold shuffled,3,0.6108734374131237,2400,600,2141,4.0
+null_overlap_control,KFold shuffled,4,0.6250740385705548,2400,600,2151,4.0
+null_overlap_control,Same shuffled folds + purge,0,-1.0640906942049209,178,600,0,4.0
+null_overlap_control,Same shuffled folds + purge,1,-0.6510850553566203,143,600,0,4.0
+null_overlap_control,Same shuffled folds + purge,2,-0.640585941941461,162,600,0,4.0
+null_overlap_control,Same shuffled folds + purge,3,-0.971657160616844,168,600,0,4.0
+null_overlap_control,Same shuffled folds + purge,4,-0.502342356849582,161,600,0,4.0
+null_overlap_control,KFold chronological,0,-1.1774521057498055,2400,600,5,4.0
+null_overlap_control,KFold chronological,1,-0.7675902743737342,2400,600,10,4.0
+null_overlap_control,KFold chronological,2,0.00957785218904239,2400,600,10,4.0
+null_overlap_control,KFold chronological,3,-0.4643128083763848,2400,600,10,4.0
+null_overlap_control,KFold chronological,4,-0.2367211732441894,2400,600,5,4.0
+null_overlap_control,Purged chronological + embargo,0,-0.16905490922362354,2393,600,0,4.0
+null_overlap_control,Purged chronological + embargo,1,-0.9561858522837479,2388,600,0,4.0
+null_overlap_control,Purged chronological + embargo,2,-0.8214077894559315,2388,600,0,4.0
+null_overlap_control,Purged chronological + embargo,3,-0.30075160819063007,2388,600,0,4.0
+null_overlap_control,Purged chronological + embargo,4,-1.6375476100300048,2395,600,0,4.0
+null_overlap_control,KFold shuffled,0,0.5866225336546471,2400,600,2176,5.0
+null_overlap_control,KFold shuffled,1,0.5615985917717773,2400,600,2150,5.0
+null_overlap_control,KFold shuffled,2,0.6398240779203412,2400,600,2129,5.0
+null_overlap_control,KFold shuffled,3,0.5976915575198676,2400,600,2151,5.0
+null_overlap_control,KFold shuffled,4,0.5869722114596446,2400,600,2140,5.0
+null_overlap_control,Same shuffled folds + purge,0,-0.9836330215992197,115,600,0,5.0
+null_overlap_control,Same shuffled folds + purge,1,-0.7737258384247243,157,600,0,5.0
+null_overlap_control,Same shuffled folds + purge,2,-0.50222218459433,190,600,0,5.0
+null_overlap_control,Same shuffled folds + purge,3,-0.5541227593046525,164,600,0,5.0
+null_overlap_control,Same shuffled folds + purge,4,-0.6601967313717265,178,600,0,5.0
+null_overlap_control,KFold chronological,0,-0.4955513310856281,2400,600,5,5.0
+null_overlap_control,KFold chronological,1,-0.10234337162749485,2400,600,10,5.0
+null_overlap_control,KFold chronological,2,-0.5267487252917338,2400,600,10,5.0
+null_overlap_control,KFold chronological,3,-0.7540703524405146,2400,600,10,5.0
+null_overlap_control,KFold chronological,4,-0.09659157912119709,2400,600,5,5.0
+null_overlap_control,Purged chronological + embargo,0,-1.1276647718253154,2393,600,0,5.0
+null_overlap_control,Purged chronological + embargo,1,-1.25793572612351,2388,600,0,5.0
+null_overlap_control,Purged chronological + embargo,2,-1.3926084253441458,2388,600,0,5.0
+null_overlap_control,Purged chronological + embargo,3,-0.5542382608247858,2388,600,0,5.0
+null_overlap_control,Purged chronological + embargo,4,-0.00020555079665629528,2395,600,0,5.0
+null_overlap_control,KFold shuffled,0,0.6576891801531428,2400,600,2170,6.0
+null_overlap_control,KFold shuffled,1,0.6182373508634691,2400,600,2119,6.0
+null_overlap_control,KFold shuffled,2,0.6139786344842851,2400,600,2179,6.0
+null_overlap_control,KFold shuffled,3,0.6285263846893252,2400,600,2155,6.0
+null_overlap_control,KFold shuffled,4,0.6059048483204381,2400,600,2134,6.0
+null_overlap_control,Same shuffled folds + purge,0,-0.7734389938987853,149,600,0,6.0
+null_overlap_control,Same shuffled folds + purge,1,-0.4057193600950397,190,600,0,6.0
+null_overlap_control,Same shuffled folds + purge,2,-0.3493417804299528,149,600,0,6.0
+null_overlap_control,Same shuffled folds + purge,3,-0.8436501106811554,161,600,0,6.0
+null_overlap_control,Same shuffled folds + purge,4,-0.327647294917488,166,600,0,6.0
+null_overlap_control,KFold chronological,0,-1.8438119715326091,2400,600,5,6.0
+null_overlap_control,KFold chronological,1,-0.39548707738629507,2400,600,10,6.0
+null_overlap_control,KFold chronological,2,-0.6748556632078577,2400,600,10,6.0
+null_overlap_control,KFold chronological,3,-0.794523640404631,2400,600,10,6.0
+null_overlap_control,KFold chronological,4,-1.436174035825342,2400,600,5,6.0
+null_overlap_control,Purged chronological + embargo,0,-0.013993856242699998,2393,600,0,6.0
+null_overlap_control,Purged chronological + embargo,1,-0.2094156076536411,2388,600,0,6.0
+null_overlap_control,Purged chronological + embargo,2,-1.2368871865458995,2388,600,0,6.0
+null_overlap_control,Purged chronological + embargo,3,-0.10989374948441433,2388,600,0,6.0
+null_overlap_control,Purged chronological + embargo,4,-0.030660660499727932,2395,600,0,6.0
+null_overlap_control,KFold shuffled,0,0.6207801267198916,2400,600,2154,7.0
+null_overlap_control,KFold shuffled,1,0.617586033450267,2400,600,2157,7.0
+null_overlap_control,KFold shuffled,2,0.6280249434247686,2400,600,2161,7.0
+null_overlap_control,KFold shuffled,3,0.6622870991409643,2400,600,2142,7.0
+null_overlap_control,KFold shuffled,4,0.60640303549176,2400,600,2109,7.0
+null_overlap_control,Same shuffled folds + purge,0,-0.27253005421015253,156,600,0,7.0
+null_overlap_control,Same shuffled folds + purge,1,-0.5157547471084072,151,600,0,7.0
+null_overlap_control,Same shuffled folds + purge,2,-0.43090413494891333,151,600,0,7.0
+null_overlap_control,Same shuffled folds + purge,3,-0.5034084724294932,170,600,0,7.0
+null_overlap_control,Same shuffled folds + purge,4,-0.4686430151175991,194,600,0,7.0
+null_overlap_control,KFold chronological,0,-0.8671420831148011,2400,600,5,7.0
+null_overlap_control,KFold chronological,1,-1.101331975910505,2400,600,10,7.0
+null_overlap_control,KFold chronological,2,-0.42025241645355593,2400,600,10,7.0
+null_overlap_control,KFold chronological,3,-0.1557960512137304,2400,600,10,7.0
+null_overlap_control,KFold chronological,4,-0.00025153016549817053,2400,600,5,7.0
+null_overlap_control,Purged chronological + embargo,0,-0.6582695961983258,2393,600,0,7.0
+null_overlap_control,Purged chronological + embargo,1,-0.13965096009484168,2388,600,0,7.0
+null_overlap_control,Purged chronological + embargo,2,-0.019216427566592476,2388,600,0,7.0
+null_overlap_control,Purged chronological + embargo,3,-1.211331147753361,2388,600,0,7.0
+null_overlap_control,Purged chronological + embargo,4,-1.1119221871738518,2395,600,0,7.0
+null_overlap_control,KFold shuffled,0,0.6141019212004208,2400,600,2085,8.0
+null_overlap_control,KFold shuffled,1,0.6368740388713605,2400,600,2142,8.0
+null_overlap_control,KFold shuffled,2,0.6043614263948547,2400,600,2111,8.0
+null_overlap_control,KFold shuffled,3,0.6156589710444805,2400,600,2183,8.0
+null_overlap_control,KFold shuffled,4,0.573552586095254,2400,600,2161,8.0
+null_overlap_control,Same shuffled folds + purge,0,-0.349653612999947,223,600,0,8.0
+null_overlap_control,Same shuffled folds + purge,1,-0.4566934580418056,159,600,0,8.0
+null_overlap_control,Same shuffled folds + purge,2,-0.5590714565913404,193,600,0,8.0
+null_overlap_control,Same shuffled folds + purge,3,-0.7087112660277535,134,600,0,8.0
+null_overlap_control,Same shuffled folds + purge,4,-0.8655334740378471,144,600,0,8.0
+null_overlap_control,KFold chronological,0,-0.19178476731531569,2400,600,5,8.0
+null_overlap_control,KFold chronological,1,-3.018963667585872,2400,600,10,8.0
+null_overlap_control,KFold chronological,2,-0.6838047741731104,2400,600,10,8.0
+null_overlap_control,KFold chronological,3,0.0032224326413876625,2400,600,10,8.0
+null_overlap_control,KFold chronological,4,-0.5751419060948093,2400,600,5,8.0
+null_overlap_control,Purged chronological + embargo,0,-0.13128465764712205,2393,600,0,8.0
+null_overlap_control,Purged chronological + embargo,1,-1.2237796511819439,2388,600,0,8.0
+null_overlap_control,Purged chronological + embargo,2,-0.34357279278401553,2388,600,0,8.0
+null_overlap_control,Purged chronological + embargo,3,-1.0484674952464168,2388,600,0,8.0
+null_overlap_control,Purged chronological + embargo,4,-0.0309921977544263,2395,600,0,8.0
+null_overlap_control,KFold shuffled,0,0.599649257350868,2400,600,2186,9.0
+null_overlap_control,KFold shuffled,1,0.6197180505670818,2400,600,2170,9.0
+null_overlap_control,KFold shuffled,2,0.6253902902684869,2400,600,2124,9.0
+null_overlap_control,KFold shuffled,3,0.574175902215557,2400,600,2149,9.0
+null_overlap_control,KFold shuffled,4,0.6021583313189046,2400,600,2129,9.0
+null_overlap_control,Same shuffled folds + purge,0,-0.4385660109593452,132,600,0,9.0
+null_overlap_control,Same shuffled folds + purge,1,-0.3955393295431566,147,600,0,9.0
+null_overlap_control,Same shuffled folds + purge,2,-0.5902434220582504,178,600,0,9.0
+null_overlap_control,Same shuffled folds + purge,3,-0.5567395889186597,152,600,0,9.0
+null_overlap_control,Same shuffled folds + purge,4,-0.6077021136740557,181,600,0,9.0
+null_overlap_control,KFold chronological,0,-0.3575168279708527,2400,600,5,9.0
+null_overlap_control,KFold chronological,1,-0.024919132410127887,2400,600,10,9.0
+null_overlap_control,KFold chronological,2,-0.3413395872877316,2400,600,10,9.0
+null_overlap_control,KFold chronological,3,-0.7990000241676918,2400,600,10,9.0
+null_overlap_control,KFold chronological,4,-0.10416997757414515,2400,600,5,9.0
+null_overlap_control,Purged chronological + embargo,0,-0.2991818329045448,2393,600,0,9.0
+null_overlap_control,Purged chronological + embargo,1,-0.39548378180585075,2388,600,0,9.0
+null_overlap_control,Purged chronological + embargo,2,-1.4328954459651468,2388,600,0,9.0
+null_overlap_control,Purged chronological + embargo,3,-0.053401338322959235,2388,600,0,9.0
+null_overlap_control,Purged chronological + embargo,4,-0.6934814771194806,2395,600,0,9.0
+market_panel_ridge,KFold chronological,0,-0.004563021281213553,180700,45200,500,
+market_panel_ridge,KFold chronological,1,-0.012696149895081055,180700,45200,1000,
+market_panel_ridge,KFold chronological,2,-0.006866367090466063,180700,45200,1000,
+market_panel_ridge,KFold chronological,3,-0.0135182683148658,180700,45200,1000,
+market_panel_ridge,KFold chronological,4,-0.002200377206127646,180800,45100,500,
+market_panel_ridge,Purged chronological + embargo,0,-0.00478836823297768,180000,45200,0,
+market_panel_ridge,Purged chronological + embargo,1,-0.012412188180419781,179500,45200,0,
+market_panel_ridge,Purged chronological + embargo,2,-0.006053119037130905,179500,45200,0,
+market_panel_ridge,Purged chronological + embargo,3,-0.015346208535547357,179500,45200,0,
+market_panel_ridge,Purged chronological + embargo,4,-0.002244754630819523,180300,45100,0,

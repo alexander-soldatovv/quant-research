@@ -1,0 +1,18 @@
+[
+  {
+    "method": "rank",
+    "max_nav_error": 1.6653345369377348e-15
+  },
+  {
+    "method": "rank_neutral",
+    "max_nav_error": 2.3869795029440866e-15
+  },
+  {
+    "method": "optimizer_no_cost_penalty",
+    "max_nav_error": 2.6645352591003757e-15
+  },
+  {
+    "method": "optimizer",
+    "max_nav_error": 5.329070518200751e-15
+  }
+]

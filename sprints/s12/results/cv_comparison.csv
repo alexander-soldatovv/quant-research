@@ -1,0 +1,7 @@
+experiment,method,mean_r2,std_r2,overlapping_train_rows,mean_train_rows
+null_overlap_control,KFold shuffled,0.6065674901117061,0.02814701012298094,106967,2400.0
+null_overlap_control,Same shuffled folds + purge,-0.5510007344464939,0.19512607104485058,0,166.68
+null_overlap_control,KFold chronological,-0.6046158506245237,0.6046858857251035,400,2400.0
+null_overlap_control,Purged chronological + embargo,-0.8184363444871107,0.7353249208671124,0,2390.4
+market_panel_ridge,KFold chronological,-0.007968836757550824,0.004980808772972895,4000,180720.0
+market_panel_ridge,Purged chronological + embargo,-0.008168927723379049,0.005489063555347055,0,179760.0
