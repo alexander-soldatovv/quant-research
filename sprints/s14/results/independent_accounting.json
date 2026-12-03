@@ -6,5 +6,13 @@
     "max_actual_position": 0.0899544914358046,
     "max_abs_actual_net": 0.06238785626939949,
     "passed": true
+  },
+  "holdout": {
+    "rows": 252,
+    "max_abs_error": 1.9984014443252818e-15,
+    "max_actual_gross": 1.1120906582621022,
+    "max_actual_position": 0.089729588964263,
+    "max_abs_actual_net": 0.046930458388682914,
+    "passed": true
   }
 }

@@ -1,0 +1,22 @@
+{
+  "automated_checks": {
+    "all_32_trials_preserved": true,
+    "at_least_16_each_family": true,
+    "development_excludes_holdout": true,
+    "freeze_committed_before_holdout": true,
+    "frozen_code_unchanged": true,
+    "receipt_matches_spec": true,
+    "only_one_frozen_holdout_variant": true,
+    "notebook_executed_without_errors": true,
+    "pdf_is_four_pages": true,
+    "ten_written_answers": true,
+    "both_defense_versions_exist": true,
+    "independent_accounting_passed": true,
+    "pytest_passed": true
+  },
+  "all_automated_checks_passed": true,
+  "personal_video_recorded": false,
+  "public_post_published": false,
+  "mentor_repository_access_confirmed": false,
+  "full_submission_complete": false
+}

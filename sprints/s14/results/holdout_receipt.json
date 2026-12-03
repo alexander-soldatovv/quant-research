@@ -1,0 +1,15 @@
+{
+  "opened_at_utc": "2026-12-03T14:29:13.468153+00:00",
+  "freeze_commit": "2ce8ce431743b033954d8cf65689cc394af1a74d",
+  "evaluated_commit": "2ce8ce431743b033954d8cf65689cc394af1a74d",
+  "selected": "ML_l1_t504_r21",
+  "spec_sha256": "846525a525de7a20122d1c08447e3b403265c63902ac137e48ba2afb7abe5750",
+  "code_sha256": {
+    "src/qr/s14.py": "0461a74d43e09cf796a96bb8077ed968f18f19f94eaf0feca92c76bcf9686ab1",
+    "src/qr/overfit.py": "6d87fb7a02d6fdac34101c40e16d9ff9f80aaf38140ed0eb7a235e0dacf49639",
+    "src/qr/backtest.py": "83b81e16b3d9971e3ba09ddababf7bfb31ddf97e648bc1d168c577eb71945645",
+    "scripts/run_s14.py": "ff8f8247a635b80b3abf9f9a05116fb4d6662bd4a80861fde080d115989a2c37"
+  },
+  "dataset_sha256": "baf937f37987aef19b8e86b550337e435d565646fe57c28b76f459c1266d7d2e",
+  "mode": "original evaluation"
+}

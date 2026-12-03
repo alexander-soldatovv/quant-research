@@ -53,6 +53,8 @@ pyzmq==27.3.0
 referencing==0.37.0
 reportlab==4.4.9
 charset-normalizer==3.5.3
+setuptools==80.9.0
+wheel==0.45.1
 rpds-py==2026.9.1
 scikit-learn==1.6.1
 scipy==1.15.3

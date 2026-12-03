@@ -1,0 +1,35 @@
+{
+  "selected": {
+    "id": "ML_l1_t504_r21",
+    "family": "ML",
+    "ridge": 1.0,
+    "train": 504,
+    "rebalance": 21
+  },
+  "start": "2024-01-02",
+  "end": "2024-12-31",
+  "observations": 252,
+  "metrics": {
+    "sharpe": -0.3692868712311022,
+    "annual_return": -0.022501659702308996,
+    "annual_volatility": 0.057210095614651686,
+    "average_daily_turnover": 0.05200001840341786,
+    "max_drawdown": -0.06494933303486672,
+    "mean_gross_exposure": 0.9984336780443938,
+    "annual_cost": 0.0131040046376613
+  },
+  "psr": {
+    "value": 0.35606228496204323,
+    "z": -0.3690042325867231,
+    "daily_sharpe": -0.02326288627901498,
+    "benchmark_daily": 0.0,
+    "observations": 252,
+    "skew": -0.13366118130305202,
+    "kurtosis": 5.933795266838405
+  },
+  "hac_t_20": -0.3092491705551732,
+  "acf1": 0.07888202567046158,
+  "freeze_commit": "2ce8ce431743b033954d8cf65689cc394af1a74d",
+  "holdout_total_return": -0.022501659702308996,
+  "holdout_gross_total_return": -0.009580366036976318
+}
