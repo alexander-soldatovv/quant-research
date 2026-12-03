@@ -1,0 +1,10 @@
+{
+  "development": {
+    "rows": 2768,
+    "max_abs_error": 9.992007221626409e-15,
+    "max_actual_gross": 1.2948817888961663,
+    "max_actual_position": 0.0899544914358046,
+    "max_abs_actual_net": 0.06238785626939949,
+    "passed": true
+  }
+}

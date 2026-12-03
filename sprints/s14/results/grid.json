@@ -1,0 +1,242 @@
+[
+  {
+    "id": "AL_k2_w40_e1_x0.25",
+    "family": "AL",
+    "factors": 2,
+    "ou_window": 40,
+    "entry": 1.0,
+    "exit": 0.25
+  },
+  {
+    "id": "AL_k2_w40_e1_x0.5",
+    "family": "AL",
+    "factors": 2,
+    "ou_window": 40,
+    "entry": 1.0,
+    "exit": 0.5
+  },
+  {
+    "id": "AL_k2_w40_e1.5_x0.25",
+    "family": "AL",
+    "factors": 2,
+    "ou_window": 40,
+    "entry": 1.5,
+    "exit": 0.25
+  },
+  {
+    "id": "AL_k2_w40_e1.5_x0.5",
+    "family": "AL",
+    "factors": 2,
+    "ou_window": 40,
+    "entry": 1.5,
+    "exit": 0.5
+  },
+  {
+    "id": "AL_k2_w60_e1_x0.25",
+    "family": "AL",
+    "factors": 2,
+    "ou_window": 60,
+    "entry": 1.0,
+    "exit": 0.25
+  },
+  {
+    "id": "AL_k2_w60_e1_x0.5",
+    "family": "AL",
+    "factors": 2,
+    "ou_window": 60,
+    "entry": 1.0,
+    "exit": 0.5
+  },
+  {
+    "id": "AL_k2_w60_e1.5_x0.25",
+    "family": "AL",
+    "factors": 2,
+    "ou_window": 60,
+    "entry": 1.5,
+    "exit": 0.25
+  },
+  {
+    "id": "AL_k2_w60_e1.5_x0.5",
+    "family": "AL",
+    "factors": 2,
+    "ou_window": 60,
+    "entry": 1.5,
+    "exit": 0.5
+  },
+  {
+    "id": "AL_k4_w40_e1_x0.25",
+    "family": "AL",
+    "factors": 4,
+    "ou_window": 40,
+    "entry": 1.0,
+    "exit": 0.25
+  },
+  {
+    "id": "AL_k4_w40_e1_x0.5",
+    "family": "AL",
+    "factors": 4,
+    "ou_window": 40,
+    "entry": 1.0,
+    "exit": 0.5
+  },
+  {
+    "id": "AL_k4_w40_e1.5_x0.25",
+    "family": "AL",
+    "factors": 4,
+    "ou_window": 40,
+    "entry": 1.5,
+    "exit": 0.25
+  },
+  {
+    "id": "AL_k4_w40_e1.5_x0.5",
+    "family": "AL",
+    "factors": 4,
+    "ou_window": 40,
+    "entry": 1.5,
+    "exit": 0.5
+  },
+  {
+    "id": "AL_k4_w60_e1_x0.25",
+    "family": "AL",
+    "factors": 4,
+    "ou_window": 60,
+    "entry": 1.0,
+    "exit": 0.25
+  },
+  {
+    "id": "AL_k4_w60_e1_x0.5",
+    "family": "AL",
+    "factors": 4,
+    "ou_window": 60,
+    "entry": 1.0,
+    "exit": 0.5
+  },
+  {
+    "id": "AL_k4_w60_e1.5_x0.25",
+    "family": "AL",
+    "factors": 4,
+    "ou_window": 60,
+    "entry": 1.5,
+    "exit": 0.25
+  },
+  {
+    "id": "AL_k4_w60_e1.5_x0.5",
+    "family": "AL",
+    "factors": 4,
+    "ou_window": 60,
+    "entry": 1.5,
+    "exit": 0.5
+  },
+  {
+    "id": "ML_l0.01_t252_r5",
+    "family": "ML",
+    "ridge": 0.01,
+    "train": 252,
+    "rebalance": 5
+  },
+  {
+    "id": "ML_l0.01_t252_r21",
+    "family": "ML",
+    "ridge": 0.01,
+    "train": 252,
+    "rebalance": 21
+  },
+  {
+    "id": "ML_l0.01_t504_r5",
+    "family": "ML",
+    "ridge": 0.01,
+    "train": 504,
+    "rebalance": 5
+  },
+  {
+    "id": "ML_l0.01_t504_r21",
+    "family": "ML",
+    "ridge": 0.01,
+    "train": 504,
+    "rebalance": 21
+  },
+  {
+    "id": "ML_l0.1_t252_r5",
+    "family": "ML",
+    "ridge": 0.1,
+    "train": 252,
+    "rebalance": 5
+  },
+  {
+    "id": "ML_l0.1_t252_r21",
+    "family": "ML",
+    "ridge": 0.1,
+    "train": 252,
+    "rebalance": 21
+  },
+  {
+    "id": "ML_l0.1_t504_r5",
+    "family": "ML",
+    "ridge": 0.1,
+    "train": 504,
+    "rebalance": 5
+  },
+  {
+    "id": "ML_l0.1_t504_r21",
+    "family": "ML",
+    "ridge": 0.1,
+    "train": 504,
+    "rebalance": 21
+  },
+  {
+    "id": "ML_l1_t252_r5",
+    "family": "ML",
+    "ridge": 1.0,
+    "train": 252,
+    "rebalance": 5
+  },
+  {
+    "id": "ML_l1_t252_r21",
+    "family": "ML",
+    "ridge": 1.0,
+    "train": 252,
+    "rebalance": 21
+  },
+  {
+    "id": "ML_l1_t504_r5",
+    "family": "ML",
+    "ridge": 1.0,
+    "train": 504,
+    "rebalance": 5
+  },
+  {
+    "id": "ML_l1_t504_r21",
+    "family": "ML",
+    "ridge": 1.0,
+    "train": 504,
+    "rebalance": 21
+  },
+  {
+    "id": "ML_l10_t252_r5",
+    "family": "ML",
+    "ridge": 10.0,
+    "train": 252,
+    "rebalance": 5
+  },
+  {
+    "id": "ML_l10_t252_r21",
+    "family": "ML",
+    "ridge": 10.0,
+    "train": 252,
+    "rebalance": 21
+  },
+  {
+    "id": "ML_l10_t504_r5",
+    "family": "ML",
+    "ridge": 10.0,
+    "train": 504,
+    "rebalance": 5
+  },
+  {
+    "id": "ML_l10_t504_r21",
+    "family": "ML",
+    "ridge": 10.0,
+    "train": 504,
+    "rebalance": 21
+  }
+]
